@@ -1,0 +1,49 @@
+/* Basic styling for Rock Paper Scissors game */
+
+body {
+  font-family:"Roboto";
+  text-align: center;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+#main-container {
+  background-color: rgb(121, 143, 152);
+  width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 2px solid #000;
+  border-radius: 5px;
+  height:600px
+}
+
+#heading {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+#paragraph {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ddd;
+}
+
+p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+span {
+  font-weight: bold;
+}

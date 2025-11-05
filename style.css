@@ -1,0 +1,60 @@
+.side-nav{
+    height:100vh;
+    width:0px;
+    position:fixed;
+    background-color:rgb(154, 148, 148);
+    top:0;
+    left:0;
+    transition:0.5s;
+    position: fixed;
+    overflow: hidden;
+    z-index:1;
+}
+.side-nav ul{
+    list-style-type: none;
+    padding:0;
+}
+.side-nav ul li{
+    padding:10px;
+    color:white;
+    font-size:20px;
+    font-weight: bold;
+    border-bottom:10px;
+}
+.nav-items {
+    display: flex;
+    flex-direction:column;
+    gap:20px;   
+}
+.side-nav ul a{
+    color:white;
+    text-decoration:none;
+    margin-left:60px;
+}
+.button{
+    background-color: rgb(90, 90, 123);
+    height:40px;
+    width:120px;
+    color:white;
+    border-radius:10px;
+    justify-content: center;
+    border-width: 0px;
+}
+.button-container{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top:400px;
+}
+
+.video-wrapper {
+  position: fixed;          /* keeps video fixed as background */
+  top: 0;
+  left: 0;
+  width: 100vw;             /* full viewport width */
+  height: 100vh;            /* full viewport height */
+  object-fit: cover;        /* ensures video fills screen without stretching */
+  z-index: -1;              /* keeps video behind all content */
+  overflow: hidden;
+}
